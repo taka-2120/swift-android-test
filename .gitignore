@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+build/
+.gradle/
+gradle/
+gradlew*
+local.properties
+.idea/
+/Packages
+xcuserdata/
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc

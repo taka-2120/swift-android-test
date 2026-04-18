@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:swift-android}",
+      "name": "Debug swift-android",
+      "target": "swift-android",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug swift-android"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:swift-android}",
+      "name": "Release swift-android",
+      "target": "swift-android",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release swift-android"
+    }
+  ]
+}
